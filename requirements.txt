@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+scikit-learn
+faker
+uuid
+jupyter
+openpyxl
+tabulate

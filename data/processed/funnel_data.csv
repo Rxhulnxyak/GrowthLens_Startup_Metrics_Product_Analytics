@@ -1,0 +1,10 @@
+Stage,Count,Stage-over-Stage %,Overall Conversion %
+signup,5000,100.0,100.0
+onboarding_step_1,3539,70.78,70.78
+onboarding_step_2,2541,71.7999434868607,50.82
+onboarding_step_3,1775,69.85438803620622,35.5
+first_project_created,2016,113.57746478873239,40.32
+invited_teammate,0,0.0,0.0
+upgrade_page_viewed,0,100.0,0.0
+payment_started,0,100.0,0.0
+payment_completed,0,100.0,0.0
